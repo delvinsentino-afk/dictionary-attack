@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(160deg, #e8eef5 0%, #f5f7fa 50%, #eef2f7 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    color: #1a2332;
+}
+
+.card {
+    background: #fff;
+    width: 100%;
+    max-width: 400px;
+    padding: 2rem 2rem 2.25rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(26, 35, 50, 0.08);
+    border: 1px solid rgba(26, 35, 50, 0.06);
+}
+
+h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: #1a2332;
+}
+
+label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 0.35rem;
+    color: #4a5568;
+}
+
+input {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    margin-bottom: 1.1rem;
+    border: 1px solid #d1d9e6;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b6ea8;
+    box-shadow: 0 0 0 3px rgba(59, 110, 168, 0.15);
+}
+
+button {
+    width: 100%;
+    margin-top: 0.25rem;
+    padding: 0.75rem;
+    background: #2c5282;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+button:hover {
+    background: #234876;
+}
+
+.message {
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+    padding: 0.65rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.25rem;
+}
+
+.message.failed {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.message.success {
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+    margin-bottom: 1.5rem;
+}
+
+.quote {
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.quote p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #374151;
+    font-style: italic;
+}
+
+.quote footer {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    font-style: normal;
+    color: #6b7280;
+    text-align: right;
+}
+
+.back-link {
+    display: block;
+    margin-top: 1.75rem;
+    text-align: center;
+    font-size: 0.875rem;
+    color: #3b6ea8;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
