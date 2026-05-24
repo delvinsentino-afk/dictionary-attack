@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 # Hardcoded login (for learning only — never do this in real apps)
 VALID_USERNAME = "admin"
-VALID_PASSWORD = "zzzzzzzzzz"
+VALID_PASSWORD = "aaaaaaaafi"
 
 
 @app.route("/")
